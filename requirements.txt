@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+python-multipart
+pydantic
+pdf2image
+pytesseract
+PyPDF2
